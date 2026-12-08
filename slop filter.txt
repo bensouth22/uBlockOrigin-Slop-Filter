@@ -16,3 +16,4 @@ google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[
 
 !removes AI overview
 google.com###Odp5De
+google.com###ULSxyf
