@@ -1,4 +1,4 @@
-!uBlock filter that removes fandom.com and prominent AI sites from google and image search
+!uBlock filter that removes prominent AI sites from google and image search
 !Ben Southwick, 2025
 
 !jsname="dTDiAc" identifies image search tiles
