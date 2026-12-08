@@ -13,6 +13,7 @@ google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[
 google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[data-hveid="CBMQAA"]):has(a[href*="pixai.art"])
 google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[data-hveid="CBMQAA"]):has(a[href*="seaart.ai"])
 google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[data-hveid="CBMQAA"]):has(a[href*="craiyon.com"])
+google.*###search :is(.g, div[jsname="dTDiAc"], div[jscontroller="SC7lYd"], div[data-hveid="CBMQAA"]):has(a[href*="kuraplan.com"])
 
 !removes AI overview
 google.com###Odp5De
